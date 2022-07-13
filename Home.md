@@ -1,6 +1,6 @@
 # VSIXUpdateReferencesInTemplateFiles
 
-Updates all reference versions of the format:
+Updates all reference versions of the format:<br/>
 <#@ assembly Name="$(SolutionDir)\packages\EntireOne.Shared.T4.2.2.25.1\lib\net45\EntireOne.Shared.T4.dll" #>
 to actual, used in packages.config
 
